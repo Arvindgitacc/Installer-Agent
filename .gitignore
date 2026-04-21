@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment
+.env
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# API Keys (important!)
+*key*
+*secret*
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
